@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-29T11:14:59.000586+00:00",
+  "updatedAt": "2026-11-30T12:25:22.855872+00:00",
   "totalCandidates": 50000,
   "working": {
-    "http": 458,
-    "https": 568,
-    "socks4": 62,
-    "socks5": 22
+    "http": 380,
+    "https": 204,
+    "socks4": 24,
+    "socks5": 10
   },
-  "mixed": 1093,
+  "mixed": 609,
   "settings": {
     "concurrency": 250,
     "checkTimeoutSeconds": 6,
     "maxProxiesPerRun": 50000,
     "minSuccesses": 3,
-    "sampleSeed": "2026-11-29",
+    "sampleSeed": "2026-11-30",
     "httpTestUrls": [
       "http://www.gstatic.com/generate_204",
       "http://detectportal.firefox.com/success.txt",
